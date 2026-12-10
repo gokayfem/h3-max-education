@@ -21,7 +21,7 @@
     "@axiom/protocol": "workspace:*",
     "@neondatabase/serverless": "^1.0.2",
     "ioredis": "^5.8.2",
-    "ws": "^8.18.3",
+    "ws": "^8.23.0",
     "zod": "^4.6.6"
   },
   "devDependencies": {
