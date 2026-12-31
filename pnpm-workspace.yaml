@@ -4,7 +4,12 @@ packages:
 
 overrides:
   esbuild: 0.28.2
-  # Keep security fixes within the major versions used by upstream dependencies.
+  # Restrict the minimatch upgrade to modern consumers. ESLint still uses v3.
+  'minimatch@10': 11.0.31
+  'cross-spawn@7': 7.1.1
+  'js-yaml@4': 4.3.3
+  'ws@8': 8.23.4
+  'semver@7': 7.8.6
   'brace-expansion@1': 1.1.22
   'brace-expansion@5': 5.0.13
   'fast-uri@3': 3.1.9
