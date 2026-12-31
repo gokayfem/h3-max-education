@@ -1,40 +1,80 @@
 import type { Metadata } from "next";
-import { Fraunces, Fredoka, Geist, Geist_Mono, Nunito, Playfair_Display } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const geistSans = Geist({
+// Bundle the Latin variable fonts from the lockfile so builds work offline.
+const geistSans = localFont({
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  weight: "100 900",
+  src: [
+    {
+      path: "../../node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2",
+      style: "normal",
+    },
+  ],
 });
 
-const geistMono = Geist_Mono({
+const geistMono = localFont({
   variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: "100 900",
+  src: [
+    {
+      path: "../../node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2",
+      style: "normal",
+    },
+  ],
 });
 
-const playfair = Playfair_Display({
+const playfair = localFont({
   variable: "--font-newsreader",
-  subsets: ["latin"],
-  style: ["normal", "italic"],
-  weight: ["400", "700", "900"],
+  weight: "400 900",
+  src: [
+    {
+      path: "../../node_modules/@fontsource-variable/playfair-display/files/playfair-display-latin-wght-normal.woff2",
+      style: "normal",
+    },
+    {
+      path: "../../node_modules/@fontsource-variable/playfair-display/files/playfair-display-latin-wght-italic.woff2",
+      style: "italic",
+    },
+  ],
 });
-const fredoka = Fredoka({
+
+const fredoka = localFont({
   variable: "--font-fredoka",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: "300 700",
+  src: [
+    {
+      path: "../../node_modules/@fontsource-variable/fredoka/files/fredoka-latin-wght-normal.woff2",
+      style: "normal",
+    },
+  ],
 });
 
-const fraunces = Fraunces({
+const fraunces = localFont({
   variable: "--font-fraunces",
-  subsets: ["latin"],
-  style: ["normal", "italic"],
-  weight: ["400", "500"],
+  weight: "100 900",
+  src: [
+    {
+      path: "../../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2",
+      style: "normal",
+    },
+    {
+      path: "../../node_modules/@fontsource-variable/fraunces/files/fraunces-latin-wght-italic.woff2",
+      style: "italic",
+    },
+  ],
 });
 
-const nunito = Nunito({
+const nunito = localFont({
   variable: "--font-nunito",
-  subsets: ["latin"],
-  weight: ["400", "600", "700", "800"],
+  weight: "200 1000",
+  src: [
+    {
+      path: "../../node_modules/@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2",
+      style: "normal",
+    },
+  ],
 });
 
 export const metadata: Metadata = {

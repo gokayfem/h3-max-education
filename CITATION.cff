@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository in your work, please cite it using the metadata below."
+title: "H3 Max Realtime Education"
+type: software
+authors:
+  - given-names: "Gökay"
+    family-names: "Aydoğan"
+    alias: gokayfem
+    affiliation: "fal.ai"
+    email: "gokay@fal.ai"
+    orcid: "https://orcid.org/0000-0002-2343-9433"
+    website: "https://www.researchgate.net/profile/Goekay-Aydogan-2"
+repository-code: "https://github.com/gokayfem/h3-max-education"
+url: "https://github.com/gokayfem/h3-max-education"
+date-released: 2026-09-01
+license: MIT
